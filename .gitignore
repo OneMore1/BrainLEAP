@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# MATLAB
+*.asv
+
+# Large neuroimaging/data artifacts
+*.nii
+*.nii.gz
+*.gii
+*.mgz
+*.mat
+*.npz
+*.npy
+
+# Generated figures and local outputs
+outputs/
+figures/
+plots/
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+*.svg
+*.emf
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Training, weights and participant caches
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+data/
+weights/
+checkpoints/
+artifacts/
+demo/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.parquet
+*.jsonl
+*.csv
+*.tsv
+!FILE_MANIFEST.csv
+.env
+.env.*
+*.pem
+*.key
+*.log
+!assets/overview.png

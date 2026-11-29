@@ -1,0 +1,36 @@
+seed: 42
+model:
+  size: tiny
+  embed_dim: 32
+  depth: 2
+  num_heads: 4
+  img_size: [16, 40]
+  patch_size: [1, 10]
+  geom_dim: 4
+  reg_tokens: 2
+  drop_path_rate: 0.0
+ssl:
+  hidden_dim: 64
+  proj_dim: 16
+  num_slices: 16
+  n_points: 17
+  regularization_weight: 0.05
+data:
+  window: 40
+  token_budget: 16
+  batch_size: 4
+  num_workers: 0
+  augment:
+    global_roi_min: 4
+    global_time: 40
+    local_roi_min: 2
+    local_time: 20
+    local_crops_number: 2
+optim:
+  epochs: 2
+  base_lr: 0.01
+  min_lr: 0.000001
+  weight_decay: 0.0005
+  weight_decay_end: 0.05
+  clip_grad: 3.0
+  amp: false

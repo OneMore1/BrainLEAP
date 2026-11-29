@@ -1,0 +1,15 @@
+BrainLEAP
+Copyright 2026 BrainLEAP contributors.
+Licensed under the Apache License, Version 2.0.
+
+The Transformer implementation uses and is informed by PyTorch Image Models
+(timm), Copyright 2020 Ross Wightman and contributors, Apache License 2.0.
+timm is installed as a dependency. Its copyright and licensing apply to
+its own components independently of this repository.
+
+The SIGReg characteristic-function regularizer is independently implemented
+from the formulation in Balestriero and LeCun, LeJEPA, arXiv:2511.08544.
+The archived third-party LeJEPA source, licensed CC-BY-NC-4.0, is not included.
+
+No license to model weights, participant data or third-party atlas masks is
+granted by this code license. Those artifacts require separate terms.

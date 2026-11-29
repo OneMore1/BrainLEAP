@@ -1,0 +1,63 @@
+seed: 42
+model:
+  size: base
+  img_size: [1000, 200]
+  patch_size: [1, 40]
+  geom_dim: 128
+  reg_tokens: 4
+  mlp_ratio: 4
+  init_values: 0.0001
+  drop_path_rate: 0.1
+  norm:
+    type: layernorm
+    qk_type: rmsnorm
+    eps: 0.000001
+ssl:
+  hidden_dim: 2048
+  proj_dim: 512
+  n_global_views: 2
+  regularization_weight: 0.05
+  num_slices: 4096
+  n_points: 17
+distributed:
+  strategy: fsdp
+  activation_checkpointing: true
+data:
+  window: 200
+  token_budget: 800
+  batch_size: 16
+  num_workers: 4
+  expected_train_records: 47943
+  expected_val_records: 1000
+  expected_atlases_per_record: 6
+  augment:
+    global_roi_ratio_range: [0.4, 0.7]
+    global_roi_min: 200
+    global_crops_scale: [0.6, 1.0]
+    global_time: 200
+    local_crops_number: 6
+    local_roi_ratio_range: [0.2, 0.4]
+    local_roi_min: 50
+    local_crops_scale: [0.3, 0.6]
+    local_time: 80
+    scale_std: 0.02
+    jitter_std_ratio: 0.01
+    roi_mask_prob: 0.05
+    time_mask_prob: 0.05
+    time_mask_span_ratio: [0.05, 0.1]
+optim:
+  epochs: 160
+  schedule_epochs: 400
+  accumulation_steps: 1
+  base_lr: 0.01
+  min_lr: 0.000001
+  layerwise_decay: 0.9
+  weight_decay: 0.0005
+  weight_decay_end: 0.05
+  clip_grad: 3.0
+  amp: true
+  amp_dtype: float16
+validation:
+  frequency: 5
+checkpoint:
+  save_every_epochs: 10

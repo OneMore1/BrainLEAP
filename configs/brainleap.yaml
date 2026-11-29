@@ -1,0 +1,18 @@
+checkpoint:
+  sha256: 9cac267c3a5a56b0c877a2dc66775f63fcddd8fde9f9d5f5145d2b811045e951
+model:
+  size: base
+  img_size: [1000, 200]
+  patch_size: [1, 40]
+  geom_dim: 128
+  reg_tokens: 4
+  mlp_ratio: 4
+  init_values: 0.0001
+  drop_path_rate: 0.1
+  norm:
+    type: layernorm
+    qk_type: rmsnorm
+    eps: 0.000001
+data:
+  window: 200
+  transform_id: 09ccae0e2896fe9b92611a14b5e3125ce5ba16b9b1c9cd683a12ce481d2a1f28
