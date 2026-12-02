@@ -26,7 +26,7 @@ The repository provides:
 
 [Model architecture](docs/model.md) | [Data format](docs/data.md) | [RBF formulation](docs/geometry.md) | [Training guide](docs/training.md) | [Downstream guide](docs/downstream.md)
 
-This package implements the RBF-conditioned BrainLEAP model. See [pretrained assets](docs/paper_reproduction.md) for download availability and the two files needed for frozen extraction. The synthetic quickstart needs neither.
+This package implements the RBF-conditioned BrainLEAP model. We distribute model files as [GitHub Release assets](https://github.com/OneMore1/BrainLEAP/releases), separately from the source tree. For frozen inference, place both `brainleap.pth` (the checkpoint) and `rbf_transform.npz` (its paired RBF and PCA transform) under `checkpoints/`. See [model files and release status](docs/paper_reproduction.md). The synthetic quickstart needs neither file.
 
 ## Quick Start
 

@@ -20,7 +20,7 @@ python quickstart/quickstart_smoke.py --work-dir outputs/quickstart --device cpu
 
 示例使用合成数据和小模型，依次完成空间支持编码、短预训练、特征提取、回归/分类读出以及跨atlas推理。主实验模型的结构配置为`configs/brainleap.yaml`：12层、12头、768维，RBF支持编码为128维，包含4个register tokens。
 
-正式权重 `brainleap.pth` 和配套 RBF 变换 `rbf_transform.npz` 单独分发，下载入口见[模型文件说明](docs/paper_reproduction.md)。合成示例不需要下载这两个文件。
+正式模型文件通过 [GitHub Releases](https://github.com/OneMore1/BrainLEAP/releases) 单独分发，不随源码下载。冻结推理需要将同一版本的 `brainleap.pth`（模型权重）和 `rbf_transform.npz`（配套 RBF 变换，含标准化和 PCA 参数）放入 `checkpoints/`。见[模型文件与发布状态](docs/paper_reproduction.md)。合成示例不需要这两个文件。
 
 ## 数据与空间支持
 
