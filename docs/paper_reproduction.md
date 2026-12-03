@@ -4,7 +4,7 @@ The main model uses 128-dimensional RBF support encodings, a 12-block transforme
 
 ## Download the model files
 
-The model distribution channel is [GitHub Releases](https://github.com/OneMore1/BrainLEAP/releases). The v0.1.0 model release is being prepared; a draft is not a published download. When published, open **Assets** and download the two files below, not the automatically generated source ZIP or tarball. The CPU quickstart runs without either file.
+Get the following files from [OneMore1/BrainLEAP on Hugging Face](https://huggingface.co/OneMore1/BrainLEAP/tree/main). The CPU quickstart does not require either file.
 
 | File | Purpose |
 | --- | --- |

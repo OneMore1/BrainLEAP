@@ -2,6 +2,8 @@
 
 ## Brain Atlases Are Spatial Tokenizers for fMRI Foundation Models
 
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OneMore1/BrainLEAP) [![Hugging Face Models](https://img.shields.io/badge/Hugging%20Face-Models-007ACC?style=flat-square&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/OneMore1/BrainLEAP)
+
 脑图谱决定如何将体素信号聚合为区域时间序列。BrainLEAP将这一定义也作为模型输入：每个区域信号与其空间支持编码配对，通过同一记录的多atlas观测学习共享表示。
 
 ![BrainLEAP概览：atlas观测、空间支持编码与共享模型](assets/overview.png)
@@ -20,7 +22,7 @@ python quickstart/quickstart_smoke.py --work-dir outputs/quickstart --device cpu
 
 示例使用合成数据和小模型，依次完成空间支持编码、短预训练、特征提取、回归/分类读出以及跨atlas推理。主实验模型的结构配置为`configs/brainleap.yaml`：12层、12头、768维，RBF支持编码为128维，包含4个register tokens。
 
-正式模型文件通过 [GitHub Releases](https://github.com/OneMore1/BrainLEAP/releases) 单独分发，不随源码下载。冻结推理需要将同一版本的 `brainleap.pth`（模型权重）和 `rbf_transform.npz`（配套 RBF 变换，含标准化和 PCA 参数）放入 `checkpoints/`。见[模型文件与发布状态](docs/paper_reproduction.md)。合成示例不需要这两个文件。
+模型权重和配套 RBF/PCA 变换：[Hugging Face](https://huggingface.co/OneMore1/BrainLEAP/tree/main)。
 
 ## 数据与空间支持
 

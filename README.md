@@ -2,6 +2,10 @@
   <h1>BrainLEAP</h1>
   <h3>Brain Atlases Are Spatial Tokenizers for fMRI Foundation Models</h3>
   <p>
+    <a href="https://github.com/OneMore1/BrainLEAP"><img alt="GitHub Repository" src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+    <a href="https://huggingface.co/OneMore1/BrainLEAP"><img alt="Hugging Face Models" src="https://img.shields.io/badge/Hugging%20Face-Models-007ACC?style=flat-square&amp;logo=huggingface&amp;logoColor=FFD21E"></a>
+  </p>
+  <p>
     <a href="#overview">Overview</a> &middot;
     <a href="#quick-start">Quick Start</a> &middot;
     <a href="#support-encoding">Support Encoding</a> &middot;
@@ -26,7 +30,7 @@ The repository provides:
 
 [Model architecture](docs/model.md) | [Data format](docs/data.md) | [RBF formulation](docs/geometry.md) | [Training guide](docs/training.md) | [Downstream guide](docs/downstream.md)
 
-This package implements the RBF-conditioned BrainLEAP model. We distribute model files as [GitHub Release assets](https://github.com/OneMore1/BrainLEAP/releases), separately from the source tree. For frozen inference, place both `brainleap.pth` (the checkpoint) and `rbf_transform.npz` (its paired RBF and PCA transform) under `checkpoints/`. See [model files and release status](docs/paper_reproduction.md). The synthetic quickstart needs neither file.
+Model weights and the paired RBF/PCA transform: [Hugging Face](https://huggingface.co/OneMore1/BrainLEAP/tree/main).
 
 ## Quick Start
 
