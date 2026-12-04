@@ -30,7 +30,7 @@ The repository provides:
 
 [Model architecture](docs/model.md) | [Data format](docs/data.md) | [RBF formulation](docs/geometry.md) | [Training guide](docs/training.md) | [Downstream guide](docs/downstream.md)
 
-Model weights and the paired RBF/PCA transform: [Hugging Face](https://huggingface.co/OneMore1/BrainLEAP/tree/main).
+Model weights and the paired RBF/PCA transform: [Hugging Face](https://huggingface.co/OneMore1/BrainLEAP/tree/8e95123cc153329ff7fc79e2e73799653071e1fa).
 
 ## Quick Start
 

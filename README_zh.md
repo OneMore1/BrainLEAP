@@ -22,7 +22,7 @@ python quickstart/quickstart_smoke.py --work-dir outputs/quickstart --device cpu
 
 示例使用合成数据和小模型，依次完成空间支持编码、短预训练、特征提取、回归/分类读出以及跨atlas推理。主实验模型的结构配置为`configs/brainleap.yaml`：12层、12头、768维，RBF支持编码为128维，包含4个register tokens。
 
-模型权重和配套 RBF/PCA 变换：[Hugging Face](https://huggingface.co/OneMore1/BrainLEAP/tree/main)。
+模型权重和配套 RBF/PCA 变换：[Hugging Face](https://huggingface.co/OneMore1/BrainLEAP/tree/8e95123cc153329ff7fc79e2e73799653071e1fa)。
 
 ## 数据与空间支持
 

@@ -4,12 +4,12 @@ The main model uses 128-dimensional RBF support encodings, a 12-block transforme
 
 ## Download the model files
 
-Get the following files from [OneMore1/BrainLEAP on Hugging Face](https://huggingface.co/OneMore1/BrainLEAP/tree/main). The CPU quickstart does not require either file.
+Get the following files from [OneMore1/BrainLEAP on Hugging Face](https://huggingface.co/OneMore1/BrainLEAP/tree/8e95123cc153329ff7fc79e2e73799653071e1fa). The CPU quickstart does not require either file.
 
 | File | Purpose |
 | --- | --- |
-| `brainleap.pth` | Pretrained encoder weights |
-| `rbf_transform.npz` | Paired RBF anchors and bandwidths, scaler mean and standard deviation, PCA mean and components |
+| [brainleap.pth](https://huggingface.co/OneMore1/BrainLEAP/resolve/8e95123cc153329ff7fc79e2e73799653071e1fa/brainleap.pth) | Pretrained encoder weights |
+| [rbf_transform.npz](https://huggingface.co/OneMore1/BrainLEAP/resolve/8e95123cc153329ff7fc79e2e73799653071e1fa/rbf_transform.npz) | Paired RBF anchors and bandwidths, scaler mean and standard deviation, PCA mean and components |
 
 Place both files under `checkpoints/`. Use the downloaded checkpoint without re-saving it: the official inference configuration verifies its file checksum. The code licence applies to the source, not the weights, participant data or third-party atlases.
 
